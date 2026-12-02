@@ -1,0 +1,4 @@
+[root@server ~]# ls -la
+[root@server tmp]# pwd
+[user@server ~]$ hostname
+[root@server /var/log]# cat messages

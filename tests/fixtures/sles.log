@@ -1,0 +1,4 @@
+server:~ # ls -la
+server:/tmp # pwd
+server:/var/log # tail -f messages
+server:~ # systemctl restart apache2

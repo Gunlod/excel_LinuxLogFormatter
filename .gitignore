@@ -1,0 +1,7 @@
+dist/*
+!dist/.gitkeep
+!dist/BUILD-STATUS.md
+.build/
+tests/results/
+*.tmp
+~$*

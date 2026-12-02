@@ -1,0 +1,3 @@
+server:~> ls
+server:/home/user> pwd
+server.example.com:~ # hostname

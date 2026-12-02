@@ -1,0 +1,9 @@
+root@server:~# ls
+user@server:~$ pwd
+user@server:/tmp$ hostname
+root@server:/var/log# tail syslog
+root@server:~ # ls
+user@server:~ $ ls
+user@server.example.com:/tmp$ pwd
+root@server:~# echo 日本語
+user@server:~$ echo 雪☃😀

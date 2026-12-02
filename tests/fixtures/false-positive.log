@@ -1,0 +1,20 @@
+# Configuration file
+# This is a comment
+#ServerRoot "/etc/httpd"
+## README
+total 1024
+-rw-r--r-- 1 root root 1024 Dec 2 09:00 test.txt
+Permission denied
+command not found
+HTTP/1.1 200 OK
+Active: active (running)
+ERROR: Connection refused
+$100
+> sample output
+root:x:0:0:root:/root:/bin/bash
+https://example.com/
+root@server:~#
+server:~ #
+[user@server ~]$
+root@server:~#   
+some text root@server:~# ls

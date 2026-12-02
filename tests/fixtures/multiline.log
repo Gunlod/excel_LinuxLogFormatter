@@ -1,0 +1,4 @@
+root@server:~# find /var/log \
+> -name "*.log" \
+> -type f
+> sample output

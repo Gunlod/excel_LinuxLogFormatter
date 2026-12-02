@@ -1,0 +1,2 @@
+(base) user@server:~$ python --version
+(.venv) user@server:~$ python main.py

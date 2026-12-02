@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon><tabs><tab id="tabLinuxLogFormatter" label="Linux Log Formatter">
+    <group id="grpLogFormat" label="ログ整形">
+      <button id="btnFormat" label="コマンド行を赤字化" size="large" imageMso="FontColorPicker" onAction="RibbonFormat" screentip="選択したログのコマンド入力行を設定色に変更します"/>
+      <button id="btnPaste" label="貼り付けて整形" size="large" imageMso="Paste" onAction="RibbonPaste"/>
+      <button id="btnUndo" label="元に戻す" size="large" imageMso="Undo" onAction="RibbonUndo"/>
+    </group>
+    <group id="grpLogSettings" label="設定">
+      <button id="btnSettings" label="判定ルール設定" imageMso="PropertySheet" onAction="RibbonSettings"/>
+      <button id="btnHelp" label="使い方" imageMso="Help" onAction="RibbonHelp"/>
+      <button id="btnAbout" label="バージョン情報" imageMso="Info" onAction="RibbonAbout"/>
+    </group>
+  </tab></tabs></ribbon>
+</customUI>

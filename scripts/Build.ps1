@@ -90,7 +90,7 @@ try {
     Release-Com $project; $project = $null
     Release-Com $excel; $excel = $null
 
-    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
     $zip = [IO.Compression.ZipFile]::Open($artifact, [IO.Compression.ZipArchiveMode]::Update)
     try {
         $entry = $zip.CreateEntry('customUI/customUI14.xml')

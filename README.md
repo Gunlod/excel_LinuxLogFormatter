@@ -85,6 +85,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Test-Excel.ps1
 
 テスト用ビルドでセルの部分文字色、既存書式、数式除外、Unicode、取り消し、設定保存、10,000行、保護シート、エラー時のロールバックを検査します。テストでは一時的な検証用ブックを使用し、ユーザーのブックには触れません。配布用は `-IncludeTests` を外して再ビルドしてください。[開発手順](docs/Development.md)、[仕様](docs/Specification.md)、[手動確認表](docs/Verification.md)も参照してください。
 
+GitHub Releases 向けのソース配布 ZIP は `scripts/Package.ps1` で作成できます。[リリース用 ZIP の手順](docs/Releasing.md)を参照してください。
+
 ## 制限とトラブルシューティング
 
 - 出力がプロンプトと同じ形なら、入力と出力を完全に区別できません。検出結果を確認してください。
